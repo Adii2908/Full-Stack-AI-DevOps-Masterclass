@@ -1,7 +1,7 @@
 name: Second CI
 
 on:
-  #push
+  push:
 
   workflow_dispatch:
     
